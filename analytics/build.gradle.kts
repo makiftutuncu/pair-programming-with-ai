@@ -3,7 +3,7 @@ plugins {
     kotlin("plugin.spring") version "2.3.20"
     id("org.springframework.boot") version "4.0.3"
     id("io.spring.dependency-management") version "1.1.7"
-    id("dev.akif.tapik.plugin.gradle") version "0.5.0-SNAPSHOT"
+    id("dev.akif.tapik.plugin.gradle") version "0.5.0"
 }
 
 group = "dev.akif.shoppinglist"
@@ -29,8 +29,8 @@ dependencies {
     implementation("tools.jackson.module:jackson-module-kotlin")
 
     implementation("dev.akif.shoppinglist:api:1.0.0")
-    implementation("dev.akif.tapik:core:0.5.0-SNAPSHOT")
-    implementation("dev.akif.tapik:spring-restclient:0.5.0-SNAPSHOT")
+    implementation("dev.akif.tapik:core:0.5.0")
+    implementation("dev.akif.tapik:spring-restclient:0.5.0")
 
     developmentOnly("org.springframework.boot:spring-boot-devtools")
     annotationProcessor("org.springframework.boot:spring-boot-configuration-processor")

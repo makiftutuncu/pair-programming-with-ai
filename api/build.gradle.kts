@@ -11,7 +11,7 @@ repositories {
     mavenLocal()
 }
 
-val tapikVersion = "0.5.0-SNAPSHOT"
+val tapikVersion = "0.5.0"
 
 dependencies {
     implementation("dev.akif.tapik:core:$tapikVersion")
