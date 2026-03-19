@@ -1,0 +1,35 @@
+POST http://localhost:8080/api/v1/users/1/shopping-list
+Content-Type: application/json
+
+{
+  "name": "Milk"
+}
+
+###
+
+POST http://localhost:8080/api/v1/users/1/shopping-list
+Content-Type: application/json
+
+{
+  "name": ""
+}
+
+###
+
+POST http://localhost:8080/api/v1/users/1/shopping-list
+Content-Type: application/json
+
+{
+  "name": "Milk"
+}
+
+###
+
+POST http://localhost:8080/api/v1/users/3/shopping-list
+Content-Type: application/json
+
+{
+  "name": "Milk"
+}
+
+###

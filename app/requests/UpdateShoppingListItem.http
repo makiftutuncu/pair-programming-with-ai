@@ -1,0 +1,55 @@
+PATCH http://localhost:8080/api/v1/users/1/shopping-list/1
+Content-Type: application/json
+
+{
+}
+
+###
+
+PATCH http://localhost:8080/api/v1/users/1/shopping-list/1
+Content-Type: application/json
+
+{
+  "name": "Almond milk"
+}
+
+###
+
+PATCH http://localhost:8080/api/v1/users/1/shopping-list/1
+Content-Type: application/json
+
+{
+  "checked": true
+}
+
+###
+
+PATCH http://localhost:8080/api/v1/users/1/shopping-list/1
+Content-Type: application/json
+
+{
+  "name": "Milk",
+  "checked": false
+}
+
+###
+
+PATCH http://localhost:8080/api/v1/users/3/shopping-list/1
+Content-Type: application/json
+
+{
+  "name": "Milk",
+  "checked": false
+}
+
+###
+
+PATCH http://localhost:8080/api/v1/users/1/shopping-list/2
+Content-Type: application/json
+
+{
+  "name": "Milk",
+  "checked": false
+}
+
+###

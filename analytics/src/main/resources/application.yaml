@@ -1,0 +1,9 @@
+server:
+  port: 8081
+
+shopping-list:
+  url: http://localhost:8080
+
+spring:
+  application:
+    name: shopping-list-analytics
